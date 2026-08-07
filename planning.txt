@@ -1,0 +1,57 @@
++-------------------+
+                  |       OSHA        |
+                  +---------+---------+
+                            |
+                            v
+                  /===================\
+                 (      Standards      )
+                  \===================/
+                            |
+                            | Classify
+                            v
+                  +-------------------+
+                  |       STEM        |
+                  +----+----+----+----+
+                       |    |    |
+         +-------------+    |    +-------------+
+         |                  |                  |
+         v                  v                  v
+       [ S ]             [ T/E ]          [ M (rare) ]
+         |                  ^
+         |                  |
+         v                  |
+  /===============\         |
+ (  Bio            )        |
+ (  Chem           )--------+ (Feeds classification
+ (  Physics        )          back into the system)
+ (  Other Sciences )
+  \===============/
+         ^
+         |
+         +---------------------------------------+
+                                                 |
+   ===================================           |
+   PROCESS PIPELINE (Right Side)                 |
+   ===================================           |
+                                                 |
+     Extract txt from web                        |
+              |                                  |
+              | scrape                           |
+              v                                  |
+          //=======\\                            |
+         ||   LLM   ||                           |
+          \\=======//                            |
+              |                                  |
+              v                                  |
+          Classify! -----------------------------+
+
+
+Process Overview
+
+Scraping: Extract the raw text and headings directly from the OSHA standards web pages.
+
+LLM Integration: Pass the extracted text through a Large Language Model to semantically analyze the context.
+
+Classification Strategy: First filter into S (Science), T/E (Technology/Engineering), or M (Mathematics). If classified as Science (S), further break it down into specific branches (Biology, Chemistry, Physics, or other specific sciences like Environmental or Health).
+
+Data Aggregation: Map the classified tags back to the original OSHA standards for clear, automated categorization.
